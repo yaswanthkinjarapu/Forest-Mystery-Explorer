@@ -1,0 +1,6 @@
+{
+  "name": "Forest Mystery Explorer",
+  "description": "Explore a procedurally generated forest to gather clues, investigate landmarks, and solve enchanted mysteries using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
